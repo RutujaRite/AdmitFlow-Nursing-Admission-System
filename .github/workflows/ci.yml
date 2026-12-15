@@ -25,4 +25,4 @@ jobs:
           java-version: '21'
 
       - name: Run Backend Tests
-        run: chmod +x mvnw && ./mvnw test
+        run: mvn -B test
