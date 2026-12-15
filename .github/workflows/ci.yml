@@ -12,7 +12,6 @@ on:
 
 jobs:
   backend-test:
-
     runs-on: ubuntu-latest
 
     steps:
@@ -26,5 +25,4 @@ jobs:
           java-version: '21'
 
       - name: Run Backend Tests
-        working-directory: backend
         run: chmod +x mvnw && ./mvnw test
