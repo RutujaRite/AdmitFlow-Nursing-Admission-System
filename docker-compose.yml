@@ -6,9 +6,8 @@ services:
     restart: always
     environment:
       POSTGRES_DB: admitflow
-      POSTGRES_USER: system
-      POSTGRES_PASSWORD: ${system123}
-    ports:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: ${DB_PASSWORD}    ports:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
