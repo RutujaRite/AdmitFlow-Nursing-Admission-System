@@ -1,17 +1,7 @@
-export type UserRole = 'student' | 'college'
-export type AuthMode = 'login' | 'register'
-export type AuthValues = Record<string, string>
-export type AuthErrors = Record<string, string>
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const PHONE_PATTERN = /^\d{10}$/
 
-interface AuthField {
-  name: string
-  label: string
-  type: 'text' | 'email' | 'tel' | 'password'
-  autoComplete?: string
-  placeholder?: string
-}
-
-export const authFields: Record<UserRole, Record<AuthMode, AuthField[]>> = {
+export const AUTH_FIELDS = {
   student: {
     login: [
       { name: 'email', label: 'Email', type: 'email', autoComplete: 'email' },
@@ -38,4 +28,32 @@ export const authFields: Record<UserRole, Record<AuthMode, AuthField[]>> = {
       { name: 'password', label: 'Password', type: 'password', autoComplete: 'new-password' },
     ],
   },
+}
+
+// Keep required-field, email, phone, and password checks outside the form component.
+export function validateAuthForm(role, mode, values) {
+  const errors = {}
+
+  AUTH_FIELDS[role][mode].forEach((field) => {
+    const value = values[field.name]?.trim() || ''
+    if (!value) {
+      errors[field.name] = `${field.label} is required.`
+    } else if (field.type === 'email' && !EMAIL_PATTERN.test(value)) {
+      errors[field.name] = 'Enter a valid email address.'
+    } else if (field.name === 'phone' && !PHONE_PATTERN.test(value)) {
+      errors[field.name] = 'Enter a valid 10-digit phone number.'
+    }
+  })
+
+  if (
+    role === 'student' &&
+    mode === 'register' &&
+    values.password &&
+    values.confirmPassword &&
+    values.password !== values.confirmPassword
+  ) {
+    errors.confirmPassword = 'Passwords do not match.'
+  }
+
+  return errors
 }

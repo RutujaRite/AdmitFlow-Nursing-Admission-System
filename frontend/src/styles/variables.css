@@ -1,0 +1,12 @@
+:root {
+  --color-text: #172326;
+  --color-muted: #72807c;
+  --color-border: #e8edeb;
+  --color-background: #f5f7f6;
+  --color-primary: #1d5145;
+  --font-body: 'DM Sans', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
+  --space-8: 36px;
+  --breakpoint-mobile: 760px;
+  --shadow-card: 0 24px 80px rgb(22 48 46 / 8%);
+}

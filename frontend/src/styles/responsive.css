@@ -1,0 +1,24 @@
+@media (max-width: 760px) {
+  .auth-page { display: block; padding: 0; background: #fff; }
+  .auth-layout { display: block; width: 100%; min-height: 100vh; border: 0; border-radius: 0; box-shadow: none; }
+  .welcome-panel { display: none; }
+  .form-panel { min-height: 100vh; justify-content: flex-start; padding: 26px 24px 18px; }
+  .mobile-brand { display: inline-flex; align-self: flex-start; margin-bottom: 48px; color: #193d36; font-size: 17px; }
+  .mobile-brand .brand-mark { width: 32px; height: 32px; font-size: 17px; }
+  .auth-form-wrap { margin: 0 auto; }
+  .legal-note { margin-top: auto; padding-top: 36px; }
+}
+
+@media (max-width: 390px) {
+  .form-panel { padding-right: 19px; padding-left: 19px; }
+  .mobile-brand { margin-bottom: 36px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
