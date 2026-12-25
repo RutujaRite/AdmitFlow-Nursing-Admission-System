@@ -1,1 +1,6 @@
 /home/rutujarite/Project-LogicVeda/backend/src/main/java/com/admitflow/BackendApplication.java
+/home/rutujarite/Project-LogicVeda/backend/src/main/java/com/admitflow/controller/InstitutionController.java
+/home/rutujarite/Project-LogicVeda/backend/src/main/java/com/admitflow/entity/Institution.java
+/home/rutujarite/Project-LogicVeda/backend/src/main/java/com/admitflow/repository/InstitutionRepository.java
+/home/rutujarite/Project-LogicVeda/backend/src/main/java/com/admitflow/security/SecurityConfig.java
+/home/rutujarite/Project-LogicVeda/backend/src/main/java/com/admitflow/service/InstitutionService.java

@@ -1,6 +1,6 @@
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const PHONE_PATTERN = /^\d{10}$/
-
+//defines the frontend fields and validation rules 
 export const AUTH_FIELDS = {
   student: {
     login: [
@@ -31,6 +31,7 @@ export const AUTH_FIELDS = {
 }
 
 // Keep required-field, email, phone, and password checks outside the form component.
+
 export function validateAuthForm(role, mode, values) {
   const errors = {}
 

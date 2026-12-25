@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import Button from '../../components/common/Button'
 import LoginForm from '../../components/forms/LoginForm'
 import './Login.css'
-
+//show the login/register screen and lets the user choose Student or College 
 export default function Login() {
   const [role, setRole] = useState('student')
   const [mode, setMode] = useState('login')

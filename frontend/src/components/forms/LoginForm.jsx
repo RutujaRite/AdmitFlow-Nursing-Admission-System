@@ -4,7 +4,7 @@ import Button from '../common/Button'
 import Input from '../common/Input'
 import { submitAuthForm } from '../../features/authentication/authService'
 import { AUTH_FIELDS, validateAuthForm } from '../../features/authentication/authValidation'
-
+// collects the form fields validates them and submit them 
 export default function LoginForm({ role, mode, onSubmittingChange }) {
   const [values, setValues] = useState({})
   const [errors, setErrors] = useState({})

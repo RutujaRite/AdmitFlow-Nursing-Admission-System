@@ -1,5 +1,5 @@
 import api from '../../services/api'
-
+//defined the intended APi path such as 
 const AUTH_ENDPOINTS = {
   student: {
     login: '/api/auth/student/login',
