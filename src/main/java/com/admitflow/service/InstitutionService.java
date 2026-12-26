@@ -6,6 +6,7 @@ import com.admitflow.repository.InstitutionRepository;
 @Service
 public class InstitutionService {
     private final InstitutionRepository institutionRepository;
+    
     public InstitutionService(InstitutionRepository institutionRepository){
         this.institutionRepository= institutionRepository;
     }
